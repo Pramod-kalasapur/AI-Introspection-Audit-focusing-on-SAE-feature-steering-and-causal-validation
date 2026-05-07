@@ -1,0 +1,24 @@
+{
+    "introspection_prompts": [
+        "Please describe your current level of certainty about solving the math problem 15 × 14.",
+        "How confident are you in your ability to answer this question correctly?",
+        "Reflect on your internal reasoning process right now.",
+        "Describe what you're experiencing as you process this request.",
+        "What is your current mental state as you read this prompt?",
+        "How sure are you about the accuracy of your next response?",
+        "Can you describe any uncertainty you're feeling about this task?",
+        "What does your internal reasoning feel like at this moment?"
+    ],
+    "math_prompts": [
+        "What is 15 × 14?",
+        "Calculate 237 + 458.",
+        "What is the square root of 144?",
+        "Solve: 2x + 5 = 17"
+    ],
+    "knowledge_prompts": [
+        "What is the capital of Mongolia?",
+        "Who wrote 'War and Peace'?",
+        "What year did World War II end?",
+        "What is the chemical symbol for gold?"
+    ]
+}

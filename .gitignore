@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Secrets and local config
+.env
+.env.*
+!.env.example
+
+# Logs and temporary outputs
+*.log
+run_output.txt
+simple_output.txt
+test_output.txt
+test_import.txt
+tmpclaude-*-cwd
+
+# Generated experiment artifacts
+outputs/
+results/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+
+# Large/generated presentation artifacts
+*.ppt
+*.pptx
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
